@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "name": "São Paulo Futebol Clube",
+        "logo": "assets/images/SaoPaulo.png",
+
+        "id": 2,
+        "name": "Sport Clube Corinthians Paulista",
+        "logo": "assets/images/Corinthians.png",
+
+        "id": 3,
+        "name": "Sociedade Esportiva Palmeiras",
+        "logo": "assets/images/Palmeiras.png",
+
+        "id": 4, 
+        "name": "Santos Futebol Clube",
+        "logo": "assets/images/Santos.png"
+        
+    }
+   ]
